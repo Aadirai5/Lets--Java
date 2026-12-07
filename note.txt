@@ -1,0 +1,211 @@
+What is Js?
+
+it is a high level interpreated language, used to make web pages intrective and dynamic...
+it is understandable by human...
+eassy to learn..
+
+A high-level language is easier for humans to read and write.
+
+interprated -The code will execute line by line
+
+Compiled - Compiled means converting the code written by a programmer into a form that the computer can understand and execute.
+how wesite will respond..
+
+Dyanimic meaning-Dynamically means something can change or happen while the program is running, instead of being fixed beforehand
+
+
+Need of JS
+Without js we can create a wepages but there will be not intractive between the wesite and user
+
+histry of Js
+in 1533-94 the perason called brenden Eich is the inventor of js
+10 days
+mocha initially named
+after few month they named livescript
+netscape and sunmicrosystem they have renamed livescript to javascript - !997 just for marketing purpose
+
+here microsoft they have invented js to complete js
+thes leads to broser wars
+
+
+ecma international  - this is companey which standersize the language
+
+ecma script - this is like rulebook 
+
+es6 ---they have introduce major updates let, var,const
+es2026--- is the current version
+
+$Features of JS
+js is the dyanamiclly types language...
+it is object oriented programing language
+js is the single threaded in nature
+js is a interprated language
+js is a weakly/loose types language
+js is a asynchonous 
+
+Advantages of learning Js
+we can use in frointend js,react,angular,vue,etc
+backend nodejs , express, mongo
+desktop- application
+gaming applicatio
+mobile development
+
+mean  - mongo express angular nodejs
+mern -  mongo express react nodejs
+
+there are three ways to add js to html file
+1.inline css
+2.internal js
+3.external js
+
+
+controll flow statement
+
+it is a statement which is used to follow the flow of js code execution
+
+--------------------------------------------------------------------------------
+Control flow statement
+
+1. Sequentional statwment
+2. conditional statemnet
+3. loopiing/ittereting statement
+4. jump Statement
+
+---------------------------------------------
+1.Sequence statement
+ how the js code execute
+
+ 2. Conditional statement
+  it is used to check the condition and based on the condition it will execute the code
+  if, else, else if, switch
+
+3. Looping/Iterating statement
+  it is used to repeat the code for a number of times
+  for, while, do while
+
+
+  4. Jump statement
+  it is used to jump the code execution from one point to another point
+  break, continue, return
+
+----------------------------------------------------------------------------
+
+let a = 10;
+let b = "10";
+console.log(a == b); // true, because it checks for value equality
+console.log(a === b); // false, because it checks for both value and type equality  
+
+------------------------------------------
+
+Turnery operator
+It is a shorthand way of writing an if-else statement. It takes three operands: a
+  condition, an expression to execute if the condition is true, and an expression to execute if the condition is false.
+
+  Syntax:
+  condition ? expressionIfTrue : expressionIfFalse;
+
+
+------------------------------------------------
+
+
+let age = 18;
+let canVote = (age >= 18) ? "Yes, you can vote." : "No, you cannot vote.";
+console.log(canVote); // Output: Yes, you can vote  
+
+
+----------------------------------
+
+Reinitialization of variable
+In JavaScript, variables declared with `var` can be reinitialized, meaning you can assign
+  a new value to the same variable. However, variables declared with `let` and `const` cannot be reinitialized in the same scope.
+
+
+  1.keyword ( var, let, const)
+
+
+  1.1 Var keyword
+
+  var age //  declaration part
+  age = 25; // initialization part
+  age = 30; // Reinitialization is allowed with var
+  var age = 35; // declaration and reinitialization in the same scope is allowed with var
+
+
+  age = 40; // Reinitialization is allowed with var
+  age = 45; // Reinitialization is allowed with var
+
+
+var keyword:-  it is a keywrd in js which is used to declare and initilaging the value and variable,
+
+declaration can done
+initialization can done
+reinitialization can done
+declaration and reinitialization can done in same scope can leads to error or bug in the code 
+
+-----------------------------------------------
+
+ 1.2  let keyword
+
+let keyword: it is modern way to declare and initialize the variable in js
+it is introduce in es6 version
+it is block scope variable
+no  bug or error in the code
+
+  let age; // declaration part
+  age = 25; // initialization part
+  age = 30; // Reinitialization is allowed with let
+  let age = 35; // This will throw an error because you cannot redeclare a variable in the same scope with let
+
+
+
+  ------------------------------------------------------
+
+  1.3 const keyword
+
+  it is a modern keyword in js which is used to declare and initialize the variable
+  it is introduce in es6 version
+  it is more strict than let and var it makes it unique and constant variable
+  it is block scope variable
+
+
+  only declaration and initialization can done
+  reinitialization and redeclaration is not allowed
+
+
+  --------------------------------------------------------------
+
+  # Looping /Iterating statement
+  it is used to repeat the code for a number of times/ mULTIPLE TIMES
+
+  for loop
+  while loop
+  do while loop
+
+  es6 loops
+  for of loop
+  for in loop
+  and more
+
+  for loop:- it is used to repeat the code for a number of times
+
+  syntax:
+  for(initialization; condition; increment/decrement){
+    Statemnets................./ code to be executed
+  }
+
+    while loop:- it is used to repeat the code for a number of times
+
+-------------------------------------------------------------------------------------
+
+Do while loop:- it is used to repeat the code for a number of times
+at least one time the code will be executed even if the condition is false
+
+  syntax:
+  do{
+    Statemnets................./ code to be executed
+  }while(condition);
+
+
+
+
+
