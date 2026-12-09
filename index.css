@@ -1,0 +1,40 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.container{
+    border: 2px solid #ff0000;
+    height: 100vh;
+    justify-content: center;
+    align-items: center;
+}
+
+.Box{
+    height: 100px;
+    width: 100px;
+    background-color: blueviolet;
+    color: aliceblue;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.Box:hover{
+    height: 100px;
+    width: 100px;
+    background-color: rgb(158, 238, 7);
+    color: aliceblue;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+   
+     /*translate x - and x for right*/
+      /*translate y - and x for up*/
+
+    transform: translate(100px, 50px);
+    transition: all 0.4s ease-in-out;
+}
+
